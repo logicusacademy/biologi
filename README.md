@@ -15,3 +15,9 @@ Silabus lengkap jenjang **SMA/MA** berdasarkan:
 ---
 
 ## Daftar Isi
+
+## Legal
+© 2024–2025 Logicus Academy. All rights reserved.  
+Disusun berdasarkan **BSKAP 046/H/KR/2025** (CP) dan **Perkaban 045/H/AN/2025** (TKA).
+
+[🔝 Kembali ke atas](#top)
